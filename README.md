@@ -12,7 +12,7 @@ One line for a placard on an office artifact: placard — this printer is out of
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (139 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (137 characters, one line, deterministic).
 
 ---
 
